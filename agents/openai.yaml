@@ -1,0 +1,7 @@
+interface:
+  display_name: "TradingAgents Skill"
+  short_description: "Bootstrap and run TradingAgents with a stable wrapper"
+  default_prompt: "Use $tradingagents-skill to bootstrap TradingAgents, run a stock analysis for a ticker and trade date, and save the report artifacts."
+
+policy:
+  allow_implicit_invocation: true
